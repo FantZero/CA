@@ -1,3 +1,5 @@
+
+
 ### 项目介绍
 1. 支持RSA、ECDSA、SM2签名算法的证书生成及签发
 2. 本项目基于SpringBoot开发，使用Maven和MySQL
@@ -50,7 +52,7 @@
 
 ### SpringCloud 方式启动
 
-1. 删除 pom.xml，更名：pom-springcloud.xml -> pom.xml
+1. 删除 cert-mgr/pom.xml，更名：cert-mgr/pom-springcloud.xml -> cert-mgr/pom.xml
 2. 修改 application.yml：`spring.datasource.url`
 3. 修改 bootstrap.yml： `spring.cloud.nacos`
 
